@@ -24,6 +24,10 @@ updates:
     directory: /e2e
     schedule:
       interval: weekly
+    ignore:
+      # Pinned to a tag of our own repository, moved by hand with each release; Dependabot offered a
+      # downgrade (v0.7.1 to v0.5.0, #24)
+      - dependency-name: "access-manager-cli"
   - package-ecosystem: github-actions
     directory: /
     schedule:
