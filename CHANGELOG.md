@@ -2,6 +2,15 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.1.0-beta.8
+
+Upgrading from 0.1.0-beta.7: replace the jar as in [INSTALL.md](INSTALL.md). No page changed and nothing needs configuring. Only a library bundled in the jar changed.
+
+- Bundled libraries: Apache HttpClient 5.6.6 (was 5.6.5), a bug-fix release, updated in THIRD-PARTY-NOTICES.txt. The Yubico WebAuthn library declares it, but neither that library nor this class calls it
+- INSTALL.md, "Scripted: amcli": amcli 0.7.1 is the current release; with amcli 0.6 or later, `amcli backup` before and after a deploy shows what it changed; what else amcli does
+- Build and test tools: JUnit 5.14.5; Bouncy Castle 1.87 for compiling and testing (on the Identity Server the class still uses Access Manager's own copy); the browser tests' Playwright 1.65.2, amcli 0.7.1 and Node.js types
+- Dependabot no longer offers updates to amcli in the browser tests: it's pinned to a release tag and moved by hand
+
 ## 0.1.0-beta.7
 
 Upgrading from 0.1.0-beta.6: the jar and the pages are unchanged apart from the version number, so there's no need to upgrade. The bundle adds a scripted install.
