@@ -2,6 +2,14 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.1.0-beta.9
+
+Upgrading from 0.1.0-beta.8: replace the jar as in [INSTALL.md](INSTALL.md). No page changed and nothing needs configuring. Only libraries bundled in the jar changed.
+
+- Bundled libraries: Jackson 2.23.1 (was 2.23.0), a patch release; Apache HttpClient 5.7 with HttpCore 5.5.1 (was 5.6.6 with 5.4.4), updated in THIRD-PARTY-NOTICES.txt. HttpClient is declared by the Yubico WebAuthn library, but neither that library nor this class calls it. Both stay relocated inside the jar and still target Java 8, so they run on the Java 11 that Access Manager 5.1.3 ships
+- INSTALL.md, "Scripted: amcli": amcli 0.7.2 is the current release
+- Build and test tools: Maven Surefire 3.7.0; the browser tests' Playwright 1.66.0 and Node.js types
+
 ## 0.1.0-beta.8
 
 Upgrading from 0.1.0-beta.7: replace the jar as in [INSTALL.md](INSTALL.md). No page changed and nothing needs configuring. Only a library bundled in the jar changed.
